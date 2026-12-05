@@ -1,6 +1,6 @@
 [package]
 name = "libxdp-sys"
-version = "1.6.1+0.0.0"
+version = "1.6.2+0.0.0"
 edition = "2021"
 description = "Rust bindings for libxdp"
 repository = "https://github.com/hi-glenn/libxdp-sys"
